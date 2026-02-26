@@ -1,0 +1,9 @@
+{
+    "name": "ExoskeletonPro",
+    "version": "1.0.0",
+    "title": "Exoskeleton Pro",
+    "author": "Antigravity",
+    "factorio_version": "1.1",
+    "dependencies": ["base >= 1.1.0"],
+    "description": "Adds a powerful Exoskeleton Pro with 10x stats."
+}
